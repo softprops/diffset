@@ -29,15 +29,15 @@
     "@actions/core": "^3.0.1",
     "@octokit/plugin-throttling": "^11.0.5",
     "@octokit/rest": "^22.0.1",
-    "minimatch": "^11.0.4"
+    "minimatch": "^11.0.9"
   },
   "devDependencies": {
     "@types/node": "^24.19.2",
-    "@vitest/coverage-v8": "^5.0.5",
+    "@vitest/coverage-v8": "^5.1.1",
     "esbuild": "^0.28.2",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "prettier": "3.9.10",
+    "lint-staged": "^17.6.2",
+    "prettier": "3.10.1",
     "typescript": "^7.0.2",
     "vitest": "^5.0.1"
   },
